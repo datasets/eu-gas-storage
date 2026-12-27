@@ -41,9 +41,10 @@ for m in sorted(V["DE"]):
     elif "2019-01" <= m <= "2021-02": assert not absent - NO_STORES, ("large member missing", m, absent); eu[m] = total   # Eurostat gives no EU total here
 # Eurostat sometimes prints 0 for a month it has no figure for (Spain, August 2026). Stores do not empty in a month: leave out the country and the EU total then.
 for c in MEMBERS:
-    for m in sorted(V[c])[1:]:
-        before = V[c].get(f"{int(m[:4]) - (m[5:] == '01')}-{(int(m[5:]) + 10) % 12 + 1:02}")
-        if V[c][m] == 0 and (before is None or before > 2): print("no figure:", c, m); V[c][m] = None; eu[m] = None
+    before = 0
+    for m in sorted(V[c]):
+        if V[c][m] == 0 and before > 2: print("no figure:", c, m); V[c][m] = eu[m] = None
+        else: before = V[c][m]
 rows = []
 for g, (code, name) in sorted(GEO.items(), key=lambda t: (t[1][0] != "EU27", t[1][1])):
     s = V[g]; k = sorted(s); newest = max(m for m in k if s[m] is not None); assert k[0] == {"RS": "2017-01"}.get(code, "2016-01") and all(num(b) - num(a) == 1 for a, b in zip(k, k[1:])) and all(v is None or -1 < v < 1400 for v in s.values()), ("month missing or not plausible", g)

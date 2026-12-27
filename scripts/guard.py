@@ -3,7 +3,8 @@
 
 python3 scripts/guard.py FILE KEY[,KEY] DATECOL MAXAGEDAYS ABS REL MAXCHANGED   (seven values per file, repeatable)
 ABS may set a limit of its own for a column: 30000,price=1.5. With blank=NAME in it, that column may lose values. With blanks=0, a column may be empty at the newest date. With step=1 a new
-row may always move by 1, however calm the column has been. With own=1 a new row is held against its own series, not all of them.
+row may always move by 1, however calm the column has been. With skip=NAME, new rows of that column are not
+held against earlier ones (for a column worked out from others). With own=1 a new row is held against its own series, not all of them.
 Stops when a published row or value has gone, the newest date is not at least as late as before or is older than
 MAXAGEDAYS, more than MAXCHANGED values differ, or one differs by more than ABS and by more than the share REL.
 Stops too when a new row moves further from the row before it than twice the largest step (or 1.5 times the largest ratio)
@@ -44,7 +45,7 @@ for f, keys, dcol, age, ab, rel, limit in zip(*[iter(a)] * 7):
         prev = {}
         for k in sorted(t, key=lambda k: t[k][dcol]):
             for c, v in t[k].items():
-                try: v = float(v) if c not in keys else None
+                try: v = float(v) if c not in keys and f'skip={c}' not in ab.split(',') else None
                 except ValueError: v = None
                 if v is None: continue
                 if (group(k), c) in prev: p = prev[group(k), c]; yield k, c, abs(v - p), max(v, p) / min(v, p) if min(v, p) > 0 else 1
