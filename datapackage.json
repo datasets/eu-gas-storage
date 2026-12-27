@@ -94,7 +94,7 @@
     {
       "name": "eu-gas-in-store",
       "title": "EU gas stores were fuller at the start of every other winter since 2016",
-      "description": "Natural gas in store in the EU at the end of each month, terawatt hours, and the average for the same month in the five years before. Stores peak around October.",
+      "description": "Natural gas in store in the EU at the end of each month, terawatt hours. One line per year since 2016; the newest is black, and 2021, the autumn before the energy crisis, dark grey.",
       "resources": [
         "monthly"
       ],
@@ -104,7 +104,7 @@
         "height": 330,
         "transform": [
           {
-            "filter": "datum.country_code == 'EU27'"
+            "filter": "datum.country_code == 'EU27' && isValid(datum.gas_in_store_twh) && datum.gas_in_store_twh != ''"
           },
           {
             "calculate": "isDate(datum.month) ? datum.month : toDate(datum.month + 'T00:00:00Z')",
@@ -122,31 +122,47 @@
                 "as": "last"
               }
             ]
+          },
+          {
+            "calculate": "toNumber(datum.gas_in_store_twh)",
+            "as": "v"
+          },
+          {
+            "calculate": "slice(datum.day,0,4)",
+            "as": "yr"
+          },
+          {
+            "calculate": "slice(datum.last,0,4)",
+            "as": "now"
+          },
+          {
+            "calculate": "utcmonth(datum.d)",
+            "as": "mo"
+          },
+          {
+            "calculate": "datetime(2000, datum.mo, 1)",
+            "as": "cal"
           }
         ],
         "layer": [
           {
             "transform": [
               {
-                "filter": "isValid(datum.five_year_average_twh) && datum.five_year_average_twh !== ''"
-              },
-              {
-                "calculate": "toNumber(datum.five_year_average_twh)*(1)",
-                "as": "v"
+                "filter": "datum.yr != datum.now && datum.yr != '2021'"
               }
             ],
             "mark": {
               "type": "line",
-              "strokeWidth": 2,
-              "color": "#a9b0bb"
+              "strokeWidth": 1.5,
+              "color": "#c9ced6"
             },
             "encoding": {
               "x": {
-                "field": "d",
+                "field": "cal",
                 "type": "temporal",
                 "axis": {
                   "title": "",
-                  "format": "%Y",
+                  "format": "%b",
                   "tickCount": 6,
                   "grid": false
                 }
@@ -164,66 +180,15 @@
                   "nice": true
                 }
               },
-              "tooltip": [
-                {
-                  "field": "d",
-                  "type": "temporal",
-                  "title": "Month",
-                  "format": "%B %Y"
-                },
-                {
-                  "field": "v",
-                  "type": "quantitative",
-                  "title": "Average of the five years before, TWh",
-                  "format": ",.0f"
-                }
-              ]
-            }
-          },
-          {
-            "transform": [
-              {
-                "filter": "isValid(datum.gas_in_store_twh) && datum.gas_in_store_twh !== ''"
-              },
-              {
-                "calculate": "toNumber(datum.gas_in_store_twh)*(1)",
-                "as": "v"
-              }
-            ],
-            "mark": {
-              "type": "line",
-              "strokeWidth": 2.6,
-              "color": "#111827"
-            },
-            "encoding": {
-              "x": {
-                "field": "d",
-                "type": "temporal",
-                "axis": {
-                  "title": "",
-                  "format": "%Y",
-                  "tickCount": 6,
-                  "grid": false
-                }
-              },
-              "y": {
-                "field": "v",
-                "type": "quantitative",
-                "axis": {
-                  "title": "Terawatt hours",
-                  "tickCount": 5,
-                  "format": ",d"
-                },
-                "scale": {
-                  "zero": true,
-                  "nice": true
-                }
+              "detail": {
+                "field": "yr",
+                "type": "nominal"
               },
               "tooltip": [
                 {
                   "field": "d",
                   "type": "temporal",
-                  "title": "Month",
+                  "title": "End of",
                   "format": "%B %Y"
                 },
                 {
@@ -238,15 +203,117 @@
           {
             "transform": [
               {
-                "filter": "datum.day == datum.last"
+                "filter": "datum.yr == '2021'"
+              }
+            ],
+            "mark": {
+              "type": "line",
+              "strokeWidth": 2.2,
+              "color": "#6b7280"
+            },
+            "encoding": {
+              "x": {
+                "field": "cal",
+                "type": "temporal",
+                "axis": {
+                  "title": "",
+                  "format": "%b",
+                  "tickCount": 6,
+                  "grid": false
+                }
               },
-              {
-                "calculate": "toNumber(datum.five_year_average_twh)*(1)",
-                "as": "v"
+              "y": {
+                "field": "v",
+                "type": "quantitative",
+                "axis": {
+                  "title": "Terawatt hours",
+                  "tickCount": 5,
+                  "format": ",d"
+                },
+                "scale": {
+                  "zero": true,
+                  "nice": true
+                }
               },
+              "detail": {
+                "field": "yr",
+                "type": "nominal"
+              },
+              "tooltip": [
+                {
+                  "field": "d",
+                  "type": "temporal",
+                  "title": "End of",
+                  "format": "%B %Y"
+                },
+                {
+                  "field": "v",
+                  "type": "quantitative",
+                  "title": "Gas in store, TWh",
+                  "format": ",.0f"
+                }
+              ]
+            }
+          },
+          {
+            "transform": [
               {
-                "calculate": "'Average ' + format(datum.v,',.0f')",
-                "as": "lab"
+                "filter": "datum.yr == datum.now"
+              }
+            ],
+            "mark": {
+              "type": "line",
+              "strokeWidth": 3,
+              "color": "#111827"
+            },
+            "encoding": {
+              "x": {
+                "field": "cal",
+                "type": "temporal",
+                "axis": {
+                  "title": "",
+                  "format": "%b",
+                  "tickCount": 6,
+                  "grid": false
+                }
+              },
+              "y": {
+                "field": "v",
+                "type": "quantitative",
+                "axis": {
+                  "title": "Terawatt hours",
+                  "tickCount": 5,
+                  "format": ",d"
+                },
+                "scale": {
+                  "zero": true,
+                  "nice": true
+                }
+              },
+              "detail": {
+                "field": "yr",
+                "type": "nominal"
+              },
+              "tooltip": [
+                {
+                  "field": "d",
+                  "type": "temporal",
+                  "title": "End of",
+                  "format": "%B %Y"
+                },
+                {
+                  "field": "v",
+                  "type": "quantitative",
+                  "title": "Gas in store, TWh",
+                  "format": ",.0f"
+                }
+              ]
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.yr == '2021' && datum.mo == 11"
               }
             ],
             "mark": {
@@ -255,15 +322,15 @@
               "fontWeight": 600,
               "color": "#6b7280",
               "align": "left",
-              "dx": 5
+              "dx": 6
             },
             "encoding": {
               "x": {
-                "field": "d",
+                "field": "cal",
                 "type": "temporal",
                 "axis": {
                   "title": "",
-                  "format": "%Y",
+                  "format": "%b",
                   "tickCount": 6,
                   "grid": false
                 }
@@ -282,7 +349,7 @@
                 }
               },
               "text": {
-                "field": "lab",
+                "field": "yr",
                 "type": "nominal"
               }
             }
@@ -291,14 +358,6 @@
             "transform": [
               {
                 "filter": "datum.day == datum.last"
-              },
-              {
-                "calculate": "toNumber(datum.gas_in_store_twh)*(1)",
-                "as": "v"
-              },
-              {
-                "calculate": "'Now ' + format(datum.v,',.0f')",
-                "as": "lab"
               }
             ],
             "mark": {
@@ -307,15 +366,16 @@
               "fontWeight": 600,
               "color": "#111827",
               "align": "left",
-              "dx": 5
+              "dx": -14,
+              "dy": 18
             },
             "encoding": {
               "x": {
-                "field": "d",
+                "field": "cal",
                 "type": "temporal",
                 "axis": {
                   "title": "",
-                  "format": "%Y",
+                  "format": "%b",
                   "tickCount": 6,
                   "grid": false
                 }
@@ -334,7 +394,7 @@
                 }
               },
               "text": {
-                "field": "lab",
+                "field": "yr",
                 "type": "nominal"
               }
             }

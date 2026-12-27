@@ -2,7 +2,7 @@
 title: "EU Gas Storage by Country, Monthly"
 url: https://datahub.io/core/eu-gas-storage
 image: chart.png
-alt: Line chart of natural gas in store in the EU at the end of each month since 2016, rising to a peak around every October. The October 2026 peak, 869 terawatt hours, is the lowest shown, 18% below the average of the five years before. Source, Eurostat.
+alt: Line chart of natural gas in store in the EU at the end of each month, one line per year since 2016. At the end of October 2026 the stock was 869 terawatt hours, below every earlier year, 2021 included. Source, Eurostat.
 utm_campaign: eu_gas_storage
 factcheck: independent agent, 27 December 2026
 ---
