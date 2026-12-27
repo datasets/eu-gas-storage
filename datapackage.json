@@ -79,7 +79,7 @@
           {
             "name": "five_year_average_twh",
             "type": "number",
-            "description": "Average for the same month in the five years before, terawatt hours. Starts in 2021."
+            "description": "Average for the same month in the five years before, terawatt hours. Starts in 2021, but in 2024 for the Netherlands and 2026 for Denmark and the EU, because the way gas was counted changed."
           },
           {
             "name": "difference_percent",
@@ -93,8 +93,8 @@
   "views": [
     {
       "name": "eu-gas-in-store",
-      "title": "EU gas stores were fuller at the start of every other winter since 2016",
-      "description": "Natural gas in store in the EU at the end of each month, terawatt hours. One line per year since 2016; the newest is black, and 2021, the autumn before the energy crisis, dark grey.",
+      "title": "EU gas stores held less in October 2026 than in any other October since 2016",
+      "description": "Natural gas in store in the EU at the end of each month, terawatt hours. One line per year since 2016: 2026 is black, and 2021, just before the energy crisis, dark grey. There is no figure for August 2026.",
       "resources": [
         "monthly"
       ],
@@ -104,7 +104,7 @@
         "height": 330,
         "transform": [
           {
-            "filter": "datum.country_code == 'EU27' && isValid(datum.gas_in_store_twh) && datum.gas_in_store_twh != ''"
+            "filter": "datum.country_code == 'EU27' "
           },
           {
             "calculate": "isDate(datum.month) ? datum.month : toDate(datum.month + 'T00:00:00Z')",
@@ -124,7 +124,7 @@
             ]
           },
           {
-            "calculate": "toNumber(datum.gas_in_store_twh)",
+            "calculate": "isValid(datum.gas_in_store_twh) && datum.gas_in_store_twh !== '' ? toNumber(datum.gas_in_store_twh) : null",
             "as": "v"
           },
           {
@@ -148,7 +148,7 @@
           {
             "transform": [
               {
-                "filter": "datum.yr != datum.now && datum.yr != '2021'"
+                "filter": "datum.yr != datum.now && datum.yr != '2021' && datum.yr != '2026'"
               }
             ],
             "mark": {
@@ -258,7 +258,62 @@
           {
             "transform": [
               {
-                "filter": "datum.yr == datum.now"
+                "filter": "datum.yr == datum.now && datum.yr != '2026'"
+              }
+            ],
+            "mark": {
+              "type": "line",
+              "strokeWidth": 3,
+              "color": "#d9480f"
+            },
+            "encoding": {
+              "x": {
+                "field": "cal",
+                "type": "temporal",
+                "axis": {
+                  "title": "",
+                  "format": "%b",
+                  "tickCount": 6,
+                  "grid": false
+                }
+              },
+              "y": {
+                "field": "v",
+                "type": "quantitative",
+                "axis": {
+                  "title": "Terawatt hours",
+                  "tickCount": 5,
+                  "format": ",d"
+                },
+                "scale": {
+                  "zero": true,
+                  "nice": true
+                }
+              },
+              "detail": {
+                "field": "yr",
+                "type": "nominal"
+              },
+              "tooltip": [
+                {
+                  "field": "d",
+                  "type": "temporal",
+                  "title": "End of",
+                  "format": "%B %Y"
+                },
+                {
+                  "field": "v",
+                  "type": "quantitative",
+                  "title": "Gas in store, TWh",
+                  "format": ",.0f"
+                }
+              ]
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.yr == '2026'"
               }
             ],
             "mark": {
@@ -357,7 +412,7 @@
           {
             "transform": [
               {
-                "filter": "datum.day == datum.last"
+                "filter": "datum.day == '2026-10-01'"
               }
             ],
             "mark": {
@@ -365,6 +420,51 @@
               "fontSize": 13,
               "fontWeight": 600,
               "color": "#111827",
+              "align": "left",
+              "dx": -14,
+              "dy": 18
+            },
+            "encoding": {
+              "x": {
+                "field": "cal",
+                "type": "temporal",
+                "axis": {
+                  "title": "",
+                  "format": "%b",
+                  "tickCount": 6,
+                  "grid": false
+                }
+              },
+              "y": {
+                "field": "v",
+                "type": "quantitative",
+                "axis": {
+                  "title": "Terawatt hours",
+                  "tickCount": 5,
+                  "format": ",d"
+                },
+                "scale": {
+                  "zero": true,
+                  "nice": true
+                }
+              },
+              "text": {
+                "field": "yr",
+                "type": "nominal"
+              }
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.day == datum.last && datum.now != '2026'"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "fontSize": 13,
+              "fontWeight": 600,
+              "color": "#d9480f",
               "align": "left",
               "dx": -14,
               "dy": 18

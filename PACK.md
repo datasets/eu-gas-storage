@@ -11,7 +11,7 @@ factcheck: independent agent, 27 December 2026
 
 Page: https://datahub.io/core/eu-gas-storage
 
-Hook: EU gas stores were fuller at the start of every other winter since 2016.
+Hook: EU gas stores held less in October 2026 than in any other October since 2016.
 
 One line: Natural gas in store in the EU and 21 countries at the end of each month.
 

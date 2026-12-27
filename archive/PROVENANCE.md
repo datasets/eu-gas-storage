@@ -4,4 +4,4 @@
 
 Licence: Eurostat allows reuse, commercial or not, with credit (https://ec.europa.eu/eurostat/help/copyright-notice). This dataset is CC BY 4.0. Eurostat is not responsible for the result.
 
-Changes made: terajoules divided by 3,600 to give terawatt hours; five-year averages worked out; the EU total from January 2019 to February 2021, which Eurostat leaves blank, added up from its members; a zero printed for Spain in August 2026 treated as no figure, and the EU total for that month left out; places that hold almost no gas, or no longer report, left out; Greece coded GR.
+Changes made: terajoules divided by 3,600 to give terawatt hours; five-year averages worked out; the EU total from January 2019 to February 2021, which Eurostat leaves blank, added up from its members; a zero printed for Spain in August 2026 treated as no figure, and the EU total for that month left out; places that hold almost no gas, or no longer report, left out; averages that cross a change in the way gas is counted (Netherlands, Denmark, EU) left blank; Greece coded GR.

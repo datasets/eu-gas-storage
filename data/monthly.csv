@@ -59,66 +59,66 @@ month,country_code,country,gas_in_store_twh,five_year_average_twh,difference_per
 2020-10-01,EU27,European Union,1138.7,,
 2020-11-01,EU27,European Union,1059.3,,
 2020-12-01,EU27,European Union,903.2,,
-2021-01-01,EU27,European Union,621.4,699.6,-11.2
-2021-02-01,EU27,European Union,453.1,564.0,-19.7
-2021-03-01,EU27,European Union,377.3,496.9,-24.1
-2021-04-01,EU27,European Union,379.4,568.3,-33.2
-2021-05-01,EU27,European Union,468.6,683.1,-31.4
-2021-06-01,EU27,European Union,581.4,801.4,-27.4
-2021-07-01,EU27,European Union,680.7,909.7,-25.2
-2021-08-01,EU27,European Union,800.0,1020.9,-21.6
-2021-09-01,EU27,European Union,878.9,1090.2,-19.4
-2021-10-01,EU27,European Union,906.7,1112.4,-18.5
-2021-11-01,EU27,European Union,792.4,1036.0,-23.5
-2021-12-01,EU27,European Union,631.8,902.7,-30.0
-2022-01-01,EU27,European Union,450.5,685.1,-34.2
-2022-02-01,EU27,European Union,355.0,538.9,-34.1
-2022-03-01,EU27,European Union,325.4,475.8,-31.6
-2022-04-01,EU27,European Union,403.7,537.9,-24.9
-2022-05-01,EU27,European Union,563.6,649.7,-13.2
-2022-06-01,EU27,European Union,687.8,765.8,-10.2
-2022-07-01,EU27,European Union,813.9,867.1,-6.1
-2022-08-01,EU27,European Union,952.8,981.5,-2.9
-2022-09-01,EU27,European Union,1050.5,1053.7,-0.3
-2022-10-01,EU27,European Union,1124.2,1080.3,4.1
-2022-11-01,EU27,European Union,1100.1,1003.8,9.6
-2022-12-01,EU27,European Union,993.7,873.6,13.8
-2023-01-01,EU27,European Union,830.9,647.7,28.3
-2023-02-01,EU27,European Union,706.2,505.0,39.8
-2023-03-01,EU27,European Union,646.7,443.1,46.0
-2023-04-01,EU27,European Union,697.6,510.4,36.7
-2023-05-01,EU27,European Union,798.7,634.7,25.9
-2023-06-01,EU27,European Union,885.8,754.5,17.4
-2023-07-01,EU27,European Union,987.8,857.2,15.2
-2023-08-01,EU27,European Union,1080.6,971.3,11.2
-2023-09-01,EU27,European Union,1117.5,1048.0,6.6
-2023-10-01,EU27,European Union,1163.9,1080.9,7.7
-2023-11-01,EU27,European Union,1119.3,1016.6,10.1
-2023-12-01,EU27,European Union,1011.4,900.5,12.3
-2024-01-01,EU27,European Union,821.0,683.4,20.1
-2024-02-01,EU27,European Union,737.9,560.5,31.7
-2024-03-01,EU27,European Union,692.6,511.0,35.5
-2024-04-01,EU27,European Union,731.1,571.9,27.8
-2024-05-01,EU27,European Union,815.8,690.3,18.2
-2024-06-01,EU27,European Union,904.5,802.0,12.8
-2024-07-01,EU27,European Union,986.9,900.1,9.6
-2024-08-01,EU27,European Union,1080.0,1005.8,7.4
-2024-09-01,EU27,European Union,1101.9,1068.9,3.1
-2024-10-01,EU27,European Union,1119.9,1101.6,1.7
-2024-11-01,EU27,European Union,1007.9,1041.4,-3.2
-2024-12-01,EU27,European Union,840.7,921.2,-8.7
-2025-01-01,EU27,European Union,640.7,718.5,-10.8
-2025-02-01,EU27,European Union,461.2,601.9,-23.4
-2025-03-01,EU27,European Union,413.6,545.3,-24.2
-2025-04-01,EU27,European Union,474.0,597.0,-20.6
-2025-05-01,EU27,European Union,577.3,707.2,-18.4
-2025-06-01,EU27,European Union,692.5,806.7,-14.2
-2025-07-01,EU27,European Union,802.0,899.5,-10.8
-2025-08-01,EU27,European Union,904.2,1002.6,-9.8
-2025-09-01,EU27,European Union,964.7,1058.6,-8.9
-2025-10-01,EU27,European Union,970.4,1090.7,-11.0
-2025-11-01,EU27,European Union,884.5,1015.8,-12.9
-2025-12-01,EU27,European Union,730.0,876.2,-16.7
+2021-01-01,EU27,European Union,621.4,,
+2021-02-01,EU27,European Union,453.1,,
+2021-03-01,EU27,European Union,377.3,,
+2021-04-01,EU27,European Union,379.4,,
+2021-05-01,EU27,European Union,468.6,,
+2021-06-01,EU27,European Union,581.4,,
+2021-07-01,EU27,European Union,680.7,,
+2021-08-01,EU27,European Union,800.0,,
+2021-09-01,EU27,European Union,878.9,,
+2021-10-01,EU27,European Union,906.7,,
+2021-11-01,EU27,European Union,792.4,,
+2021-12-01,EU27,European Union,631.8,,
+2022-01-01,EU27,European Union,450.5,,
+2022-02-01,EU27,European Union,355.0,,
+2022-03-01,EU27,European Union,325.4,,
+2022-04-01,EU27,European Union,403.7,,
+2022-05-01,EU27,European Union,563.6,,
+2022-06-01,EU27,European Union,687.8,,
+2022-07-01,EU27,European Union,813.9,,
+2022-08-01,EU27,European Union,952.8,,
+2022-09-01,EU27,European Union,1050.5,,
+2022-10-01,EU27,European Union,1124.2,,
+2022-11-01,EU27,European Union,1100.1,,
+2022-12-01,EU27,European Union,993.7,,
+2023-01-01,EU27,European Union,830.9,,
+2023-02-01,EU27,European Union,706.2,,
+2023-03-01,EU27,European Union,646.7,,
+2023-04-01,EU27,European Union,697.6,,
+2023-05-01,EU27,European Union,798.7,,
+2023-06-01,EU27,European Union,885.8,,
+2023-07-01,EU27,European Union,987.8,,
+2023-08-01,EU27,European Union,1080.6,,
+2023-09-01,EU27,European Union,1117.5,,
+2023-10-01,EU27,European Union,1163.9,,
+2023-11-01,EU27,European Union,1119.3,,
+2023-12-01,EU27,European Union,1011.4,,
+2024-01-01,EU27,European Union,821.0,,
+2024-02-01,EU27,European Union,737.9,,
+2024-03-01,EU27,European Union,692.6,,
+2024-04-01,EU27,European Union,731.1,,
+2024-05-01,EU27,European Union,815.8,,
+2024-06-01,EU27,European Union,904.5,,
+2024-07-01,EU27,European Union,986.9,,
+2024-08-01,EU27,European Union,1080.0,,
+2024-09-01,EU27,European Union,1101.9,,
+2024-10-01,EU27,European Union,1119.9,,
+2024-11-01,EU27,European Union,1007.9,,
+2024-12-01,EU27,European Union,840.7,,
+2025-01-01,EU27,European Union,640.7,,
+2025-02-01,EU27,European Union,461.2,,
+2025-03-01,EU27,European Union,413.6,,
+2025-04-01,EU27,European Union,474.0,,
+2025-05-01,EU27,European Union,577.3,,
+2025-06-01,EU27,European Union,692.5,,
+2025-07-01,EU27,European Union,802.0,,
+2025-08-01,EU27,European Union,904.2,,
+2025-09-01,EU27,European Union,964.7,,
+2025-10-01,EU27,European Union,970.4,,
+2025-11-01,EU27,European Union,884.5,,
+2025-12-01,EU27,European Union,730.0,,
 2026-01-01,EU27,European Union,486.6,672.9,-27.7
 2026-02-01,EU27,European Union,364.8,542.7,-32.8
 2026-03-01,EU27,European Union,344.9,491.1,-29.8
@@ -844,66 +844,66 @@ month,country_code,country,gas_in_store_twh,five_year_average_twh,difference_per
 2020-10-01,DK,Denmark,25.0,,
 2020-11-01,DK,Denmark,24.6,,
 2020-12-01,DK,Denmark,24.0,,
-2021-01-01,DK,Denmark,7.2,22.4,-67.8
-2021-02-01,DK,Denmark,5.2,20.6,-74.7
-2021-03-01,DK,Denmark,4.0,19.7,-79.4
-2021-04-01,DK,Denmark,3.6,19.9,-81.7
-2021-05-01,DK,Denmark,3.8,20.9,-81.8
-2021-06-01,DK,Denmark,4.6,22.2,-79.4
-2021-07-01,DK,Denmark,5.7,23.9,-76.3
-2021-08-01,DK,Denmark,6.4,25.1,-74.3
-2021-09-01,DK,Denmark,7.4,25.6,-71.0
-2021-10-01,DK,Denmark,7.3,26.0,-71.8
-2021-11-01,DK,Denmark,6.8,25.6,-73.3
-2021-12-01,DK,Denmark,6.4,24.7,-74.2
-2022-01-01,DK,Denmark,5.5,19.2,-71.1
-2022-02-01,DK,Denmark,4.2,17.3,-75.7
-2022-03-01,DK,Denmark,3.3,16.4,-79.8
-2022-04-01,DK,Denmark,3.9,16.5,-76.5
-2022-05-01,DK,Denmark,6.1,17.2,-64.8
-2022-06-01,DK,Denmark,7.6,18.4,-58.7
-2022-07-01,DK,Denmark,8.5,19.9,-57.2
-2022-08-01,DK,Denmark,9.2,21.1,-56.6
-2022-09-01,DK,Denmark,9.2,21.7,-57.8
-2022-10-01,DK,Denmark,9.3,22.1,-57.6
-2022-11-01,DK,Denmark,9.8,21.8,-54.8
-2022-12-01,DK,Denmark,9.2,21.2,-56.6
-2023-01-01,DK,Denmark,8.7,15.9,-45.4
-2023-02-01,DK,Denmark,7.8,14.2,-44.9
-2023-03-01,DK,Denmark,7.3,13.4,-45.8
-2023-04-01,DK,Denmark,7.2,13.7,-47.6
-2023-05-01,DK,Denmark,7.5,14.6,-48.7
-2023-06-01,DK,Denmark,7.2,15.8,-54.5
-2023-07-01,DK,Denmark,8.0,17.0,-53.2
-2023-08-01,DK,Denmark,8.8,17.9,-51.0
-2023-09-01,DK,Denmark,9.2,18.4,-50.1
-2023-10-01,DK,Denmark,9.9,18.6,-46.9
-2023-11-01,DK,Denmark,9.4,18.5,-49.3
-2023-12-01,DK,Denmark,9.3,18.0,-48.3
-2024-01-01,DK,Denmark,7.9,13.3,-40.7
-2024-02-01,DK,Denmark,7.0,12.1,-42.0
-2024-03-01,DK,Denmark,6.0,11.4,-47.6
-2024-04-01,DK,Denmark,5.6,11.6,-51.9
-2024-05-01,DK,Denmark,5.8,12.5,-53.3
-2024-06-01,DK,Denmark,6.5,13.3,-51.3
-2024-07-01,DK,Denmark,7.7,14.3,-46.0
-2024-08-01,DK,Denmark,8.0,15.0,-46.9
-2024-09-01,DK,Denmark,6.9,15.3,-54.7
-2024-10-01,DK,Denmark,8.0,15.5,-48.7
-2024-11-01,DK,Denmark,7.1,15.3,-53.4
-2024-12-01,DK,Denmark,6.7,14.9,-55.3
-2025-01-01,DK,Denmark,5.5,10.4,-47.2
-2025-02-01,DK,Denmark,4.0,9.2,-56.6
-2025-03-01,DK,Denmark,3.5,8.3,-58.1
-2025-04-01,DK,Denmark,3.5,8.3,-57.4
-2025-05-01,DK,Denmark,3.5,9.0,-60.8
-2025-06-01,DK,Denmark,3.4,9.7,-64.5
-2025-07-01,DK,Denmark,3.9,10.8,-63.7
-2025-08-01,DK,Denmark,4.6,11.4,-60.2
-2025-09-01,DK,Denmark,5.4,11.5,-52.8
-2025-10-01,DK,Denmark,6.7,11.9,-43.9
-2025-11-01,DK,Denmark,6.4,11.6,-45.0
-2025-12-01,DK,Denmark,5.4,11.1,-51.6
+2021-01-01,DK,Denmark,7.2,,
+2021-02-01,DK,Denmark,5.2,,
+2021-03-01,DK,Denmark,4.0,,
+2021-04-01,DK,Denmark,3.6,,
+2021-05-01,DK,Denmark,3.8,,
+2021-06-01,DK,Denmark,4.6,,
+2021-07-01,DK,Denmark,5.7,,
+2021-08-01,DK,Denmark,6.4,,
+2021-09-01,DK,Denmark,7.4,,
+2021-10-01,DK,Denmark,7.3,,
+2021-11-01,DK,Denmark,6.8,,
+2021-12-01,DK,Denmark,6.4,,
+2022-01-01,DK,Denmark,5.5,,
+2022-02-01,DK,Denmark,4.2,,
+2022-03-01,DK,Denmark,3.3,,
+2022-04-01,DK,Denmark,3.9,,
+2022-05-01,DK,Denmark,6.1,,
+2022-06-01,DK,Denmark,7.6,,
+2022-07-01,DK,Denmark,8.5,,
+2022-08-01,DK,Denmark,9.2,,
+2022-09-01,DK,Denmark,9.2,,
+2022-10-01,DK,Denmark,9.3,,
+2022-11-01,DK,Denmark,9.8,,
+2022-12-01,DK,Denmark,9.2,,
+2023-01-01,DK,Denmark,8.7,,
+2023-02-01,DK,Denmark,7.8,,
+2023-03-01,DK,Denmark,7.3,,
+2023-04-01,DK,Denmark,7.2,,
+2023-05-01,DK,Denmark,7.5,,
+2023-06-01,DK,Denmark,7.2,,
+2023-07-01,DK,Denmark,8.0,,
+2023-08-01,DK,Denmark,8.8,,
+2023-09-01,DK,Denmark,9.2,,
+2023-10-01,DK,Denmark,9.9,,
+2023-11-01,DK,Denmark,9.4,,
+2023-12-01,DK,Denmark,9.3,,
+2024-01-01,DK,Denmark,7.9,,
+2024-02-01,DK,Denmark,7.0,,
+2024-03-01,DK,Denmark,6.0,,
+2024-04-01,DK,Denmark,5.6,,
+2024-05-01,DK,Denmark,5.8,,
+2024-06-01,DK,Denmark,6.5,,
+2024-07-01,DK,Denmark,7.7,,
+2024-08-01,DK,Denmark,8.0,,
+2024-09-01,DK,Denmark,6.9,,
+2024-10-01,DK,Denmark,8.0,,
+2024-11-01,DK,Denmark,7.1,,
+2024-12-01,DK,Denmark,6.7,,
+2025-01-01,DK,Denmark,5.5,,
+2025-02-01,DK,Denmark,4.0,,
+2025-03-01,DK,Denmark,3.5,,
+2025-04-01,DK,Denmark,3.5,,
+2025-05-01,DK,Denmark,3.5,,
+2025-06-01,DK,Denmark,3.4,,
+2025-07-01,DK,Denmark,3.9,,
+2025-08-01,DK,Denmark,4.6,,
+2025-09-01,DK,Denmark,5.4,,
+2025-10-01,DK,Denmark,6.7,,
+2025-11-01,DK,Denmark,6.4,,
+2025-12-01,DK,Denmark,5.4,,
 2026-01-01,DK,Denmark,3.7,7.0,-47.4
 2026-02-01,DK,Denmark,2.7,5.7,-51.4
 2026-03-01,DK,Denmark,3.0,4.8,-38.3
@@ -1890,42 +1890,42 @@ month,country_code,country,gas_in_store_twh,five_year_average_twh,difference_per
 2020-10-01,NL,Netherlands,130.6,,
 2020-11-01,NL,Netherlands,126.2,,
 2020-12-01,NL,Netherlands,108.0,,
-2021-01-01,NL,Netherlands,68.8,123.6,-44.4
-2021-02-01,NL,Netherlands,44.6,104.6,-57.4
-2021-03-01,NL,Netherlands,34.2,93.4,-63.4
-2021-04-01,NL,Netherlands,28.0,103.9,-73.1
-2021-05-01,NL,Netherlands,31.0,119.2,-74.0
-2021-06-01,NL,Netherlands,45.0,135.6,-66.8
-2021-07-01,NL,Netherlands,57.5,148.7,-61.4
-2021-08-01,NL,Netherlands,71.6,160.0,-55.3
-2021-09-01,NL,Netherlands,86.6,169.6,-49.0
-2021-10-01,NL,Netherlands,85.9,169.1,-49.2
-2021-11-01,NL,Netherlands,76.0,157.3,-51.7
-2021-12-01,NL,Netherlands,48.8,135.2,-63.9
-2022-01-01,NL,Netherlands,38.7,107.3,-63.9
-2022-02-01,NL,Netherlands,31.7,87.0,-63.6
-2022-03-01,NL,Netherlands,30.6,78.5,-61.0
-2022-04-01,NL,Netherlands,39.1,87.6,-55.3
-2022-05-01,NL,Netherlands,57.9,99.9,-42.1
-2022-06-01,NL,Netherlands,76.9,116.0,-33.7
-2022-07-01,NL,Netherlands,95.4,127.9,-25.4
-2022-08-01,NL,Netherlands,109.6,141.1,-22.4
-2022-09-01,NL,Netherlands,129.4,153.1,-15.5
-2022-10-01,NL,Netherlands,129.6,152.9,-15.2
-2022-11-01,NL,Netherlands,124.8,143.9,-13.3
-2022-12-01,NL,Netherlands,108.1,122.6,-11.8
-2023-01-01,NL,Netherlands,95.6,80.3,19.1
-2023-02-01,NL,Netherlands,89.6,61.9,44.8
-2023-03-01,NL,Netherlands,83.1,52.8,57.4
-2023-04-01,NL,Netherlands,87.6,59.9,46.4
-2023-05-01,NL,Netherlands,98.3,73.4,34.0
-2023-06-01,NL,Netherlands,112.5,90.8,23.9
-2023-07-01,NL,Netherlands,126.6,104.6,21.0
-2023-08-01,NL,Netherlands,135.8,118.4,14.7
-2023-09-01,NL,Netherlands,137.1,133.4,2.8
-2023-10-01,NL,Netherlands,140.6,133.9,5.0
-2023-11-01,NL,Netherlands,134.8,125.9,7.1
-2023-12-01,NL,Netherlands,117.0,108.6,7.7
+2021-01-01,NL,Netherlands,68.8,,
+2021-02-01,NL,Netherlands,44.6,,
+2021-03-01,NL,Netherlands,34.2,,
+2021-04-01,NL,Netherlands,28.0,,
+2021-05-01,NL,Netherlands,31.0,,
+2021-06-01,NL,Netherlands,45.0,,
+2021-07-01,NL,Netherlands,57.5,,
+2021-08-01,NL,Netherlands,71.6,,
+2021-09-01,NL,Netherlands,86.6,,
+2021-10-01,NL,Netherlands,85.9,,
+2021-11-01,NL,Netherlands,76.0,,
+2021-12-01,NL,Netherlands,48.8,,
+2022-01-01,NL,Netherlands,38.7,,
+2022-02-01,NL,Netherlands,31.7,,
+2022-03-01,NL,Netherlands,30.6,,
+2022-04-01,NL,Netherlands,39.1,,
+2022-05-01,NL,Netherlands,57.9,,
+2022-06-01,NL,Netherlands,76.9,,
+2022-07-01,NL,Netherlands,95.4,,
+2022-08-01,NL,Netherlands,109.6,,
+2022-09-01,NL,Netherlands,129.4,,
+2022-10-01,NL,Netherlands,129.6,,
+2022-11-01,NL,Netherlands,124.8,,
+2022-12-01,NL,Netherlands,108.1,,
+2023-01-01,NL,Netherlands,95.6,,
+2023-02-01,NL,Netherlands,89.6,,
+2023-03-01,NL,Netherlands,83.1,,
+2023-04-01,NL,Netherlands,87.6,,
+2023-05-01,NL,Netherlands,98.3,,
+2023-06-01,NL,Netherlands,112.5,,
+2023-07-01,NL,Netherlands,126.6,,
+2023-08-01,NL,Netherlands,135.8,,
+2023-09-01,NL,Netherlands,137.1,,
+2023-10-01,NL,Netherlands,140.6,,
+2023-11-01,NL,Netherlands,134.8,,
+2023-12-01,NL,Netherlands,117.0,,
 2024-01-01,NL,Netherlands,93.3,75.0,24.3
 2024-02-01,NL,Netherlands,81.6,62.0,31.6
 2024-03-01,NL,Netherlands,76.1,55.3,37.7

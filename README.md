@@ -12,13 +12,14 @@ EU countries had 869 terawatt hours of natural gas in store at the end of Octobe
 
 ## Data
 
-`data/monthly.csv`: one row per country and month since January 2016 (Serbia since 2017), with the gas in store at the end of the month, the average for the same month in the five years before, and the gap between them. Averages start in 2021.
+`data/monthly.csv`: one row per country and month since January 2016 (Serbia since 2017), with the gas in store at the end of the month, the average for the same month in the five years before, and the gap between them. Averages start in 2021, but in 2024 for the Netherlands and in 2026 for Denmark and the EU.
 
 ## Caveats
 
 - **Amounts, not percent full.** Eurostat does not give the size of the stores.
 - **Gas is counted where it lies**, not by who owns it. Some countries store gas for their neighbours.
-- **Liquefied gas in port tanks counts too**, as does gas in pipelines where countries report it. The gas that must stay underground to keep pressure up is left out.
+- **Liquefied gas in port tanks counts too.** The gas that must stay underground to keep pressure up is left out.
+- **Older figures for the Netherlands (to 2018) and Denmark (to 2020) seem to include that gas**: both drop sharply in a single January. This lifts the EU total in those years too, by up to about 90 terawatt hours, so we give no averages that reach back that far. The EU's low in October 2026 does not depend on it: without the two countries it is still the lowest October since 2016.
 - **The five-year average includes 2021**, a low year.
 - **Spain and the EU have no figure for August 2026**: Eurostat prints a zero for Spain, which we leave out.
 - **Eurostat gives no EU total from January 2019 to February 2021**; we added up its members.

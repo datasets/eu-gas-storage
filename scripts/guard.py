@@ -7,7 +7,7 @@ row may always move by 1, however calm the column has been. With skip=NAME, new 
 held against earlier ones (for a column worked out from others). With own=1 a new row is held against its own series, not all of them.
 Stops when a published row or value has gone, the newest date is not at least as late as before or is older than
 MAXAGEDAYS, more than MAXCHANGED values differ, or one differs by more than ABS and by more than the share REL.
-Stops too when a new row moves further from the row before it than twice the largest step (or 1.5 times the largest ratio)
+Stops too when a new row moves further from the row before it than twice the largest step (or 1.5 times, or ratio=N times, the largest ratio)
 ever published in that column,
 or when a column that was filled at the newest date before is empty at the newest date now.
 """
@@ -56,8 +56,8 @@ for f, keys, dcol, age, ab, rel, limit in zip(*[iter(a)] * 7):
     top = {}
     for k, c, s, q in steps(old):
         for t in {own(k, c), c}: a, b = top.get(t, (0, 1)); top[t] = max(a, s), max(b, q)
-    calm = float(dict(p.split('=') for p in ab.split(',')[1:]).get('step', 0))
-    for k, c, s, q in steps(new): assert k in old or s <= calm or (s <= 2 * top[own(k, c)][0] and (q <= 1.5 * top[own(k, c)][1] or s <= .5 * top[own(k, c)][0])), (f, 'jump', k, c, new[k][c])
+    calm = float(dict(p.split('=') for p in ab.split(',')[1:]).get('step', 0)); ratio = float(dict(p.split('=') for p in ab.split(',')[1:]).get('ratio', 1.5))
+    for k, c, s, q in steps(new): assert k in old or s <= calm or (s <= 2 * top[own(k, c)][0] and (q <= ratio * top[own(k, c)][1] or s <= .5 * top[own(k, c)][0])), (f, 'jump', k, c, new[k][c])
     def filled(t, d): return {c for r in t.values() if r[dcol] == d for c, v in r.items() if v != '' and f'blank={c}' not in ab.split(',')}
     assert 'blanks=0' in ab.split(',') or (a := filled(old, last(old))) <= (b := filled(new, last(new))), (f, 'column empty at the newest date', a - b)
     print(f, len(new), 'rows, newest', last(new), '| new', len(new) - len(old), '| revised', changed)
